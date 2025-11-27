@@ -1,37 +1,47 @@
+<!-- Contenedor del video flotante -->
+<div id="video-popup" class="video-popup">
+  <div class="video-popup-content">
+    <span id="close-video" class="close-video">&times;</span>
+    <iframe id="video-iframe" width="560" height="315" src="" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+</div>
+
 <section class="select-page">
+  <h1 class="white-title">Choose a Video</h1>
   <!-- HUNTR/X -->
-  <h1 class="section-title pink-title">HUNTR/X</h1>
+  <!-- Using Invidious Instances to avoid embedding restrictions (bad boy, dont do it) -->
+  <h1 class="section-title pink-title" style="font-size: 1.8rem; margin-top: 0;">HUNTR/X</h1>
   <div class="song-grid">
-    <div class="song-card pink-border pink-border">
+    <div class="song-card pink-border pink-border" data-video-url="https://inv.perditum.com/embed/yebNIHKAC4A">
       <img src="/img/songGolden.webp" alt="Golden">
       <div class="song-overlay">Golden</div>
     </div>
-    <div class="song-card pink-border">
+    <div class="song-card pink-border" data-video-url="https://inv.perditum.com/embed/l8Dr7vzMSVE">
       <img src="/img/songTakeDown.webp" alt="Takedown">
       <div class="song-overlay">Takedown</div>
     </div>
-    <div class="song-card pink-border">
+    <div class="song-card pink-border" data-video-url="https://inv.perditum.com/embed/QGsevnbItdU">
       <img src="/img/songHowItsDone.webp" alt="Eclipse">
       <div class="song-overlay">How It's Done</div>
     </div>
-    <div class="song-card pink-border">
+    <div class="song-card pink-border" data-video-url="https://inv.perditum.com/embed/TbMEMCvFbZk">
       <img src="/img/songWhatItSoundsLike.webp" alt="Hearts Ablaze">
       <div class="song-overlay">What It Sounds Like</div>
     </div>
   </div>
 
   <!-- SAJA BOYS -->
-  <h1 class="section-title blue-title">SAJA BOYS</h1>
+  <h1 class="section-title blue-title" style="font-size: 1.8rem;">SAJA BOYS</h1>
   <div class="song-grid">
-    <div class="song-card blue-border">
+    <div class="song-card blue-border" data-video-url="https://inv.perditum.com/embed/983bBbJx0Mk">
       <img src="/img/songSodaPop.webp" alt="Inferno">
       <div class="song-overlay">Soda Pop</div>
     </div>
-    <div class="song-card blue-border">
+    <div class="song-card blue-border" data-video-url="https://inv.perditum.com/embed/cWppAbqm9I8">
       <img src="/img/songYourIdol.webp" alt="Shadowplay">
       <div class="song-overlay">Your Idol</div>
     </div>
-    <div class="song-card blue-border">
+    <div class="song-card blue-border" data-video-url="https://inv.perditum.com/embed/fjOeJssZX_Q">
       <img src="/img/songFree.webp" alt="Phantom">
       <div class="song-overlay">Free</div>
     </div>
